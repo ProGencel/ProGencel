@@ -41,14 +41,6 @@
     width="100%" alt="Weekly Coding Time" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/ProGencel/ProGencel/wakatime-output/all-time-light.svg" />
-  <img
-    src="https://raw.githubusercontent.com/ProGencel/ProGencel/wakatime-output/all-time-dark.svg"
-    width="100%" alt="All Time Coding" />
-</picture>
-
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=progencel&title=%3E+Projects&mode=light&v=2026-11-11" />
